@@ -4,7 +4,7 @@ import requests
 import time
 
 # ⚠️ Put here your Merriam-Webster API Key
-API_KEY = "SUA_API_KEY_AQUI"
+API_KEY = "460be6c1-142a-4a5e-865e-be8a87020b23"
 
 def get_definition(word):
     url = f"https://www.dictionaryapi.com/api/v3/references/collegiate/json/{word}?key={API_KEY}"
