@@ -39,7 +39,7 @@ def main():
         sheet[f"B{i}"] = ""
 
     # Save file
-    workbook.save("1000_palavras.xlsx")
+    workbook.save("1000_english_words.xlsx")
 
     print("✅ File generated successfully!")
     print("📄 Name: 1000_english_words.xlsx")
